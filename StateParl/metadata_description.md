@@ -70,7 +70,7 @@ This section explains the functionality of the advanced search feature.
 | L.F.M. | Gruppe Löhmann, Felgenträger, Magnitz |
 | LKR | Liberal-Konservative Reformer |
 | M.R.F. | Gruppe Magnitz, Runge, Felgenträger |
-| non-party | Speaker without party affiliation |
+| non-party | Not affiliated to any party |
 | NPD | Nationaldemokratische Partei Deutschlands |
 | ÖDP | Ökologisch-Demokratische Partei |
 | PDS | Partei des Demokratischen Sozialismus |
