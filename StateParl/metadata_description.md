@@ -8,6 +8,7 @@
 | party_id | Internal unique ID for each party |
 | legislativeperiod | The legislative period |
 | sessionno | The session number |
+|speechno|Sequential number indicating the order of the speech contribution within the session |
 | date | The date of the session |
 | source_file | Link to the source file |
 | name | Full name of the speaker |
@@ -46,37 +47,39 @@ This section explains the functionality of the advanced search feature.
 
 | **Field name**              | **Description**  |
 |-----------|-------------|
-|--------|------|
 | AfD | Alternative für Deutschland |
+| BBR | Bremer Bürgerliche Reformer |
+| BD | Bündnis Deutschland |
+| BfTh | Bürger für Thüringen |
+| BIW | Bürger in Wut |
+| BMV | Bürger für Mecklenburg-Vorpommern |
+| BSW | Bündnis Sahra Wagenknecht |
+| Bündnis 90/Die Grünen | Bündnis 90/Die Grünen |
+| Bürgerallianz | Bürgerallianz Bremen/Bremerhaven |
 | CDU | Christlich Demokratische Union Deutschlands |
 | CSU | Christlich-Soziale Union |
 | DIE LINKE | DIE LINKE |
 | Die PARTEI | Die Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative |
 | DP | Die Deutsche Partei |
-| FDP | Freie Demokratische Partei |
-| SPD | Sozialdemokratische Partei Deutschlands |
-| Bündnis 90/Die Grünen | Bündnis 90/Die Grünen |
-| LKR | Liberal-Konservative Reformer |
-| Schill-Partei | Partei Rechtsstaatlicher Offensive |
-| non-party |  |
-| FW | Freie Wähler |
-| BIW | Bürger in Wut |
-| BMV | Bürger für Mecklenburg-Vorpommern |
-| BfTh | Bürger für Thüringen |
-| BD | Bündnis Deutschland |
 | DVU | Deutsche Volksunion |
 | FAMILIE | Familien-Partei Deutschlands |
+| FDP | Freie Demokratische Partei |
 | FDVP | Freiheitliche Deutsche Volkspartei |
+| FW | Freie Wähler |
 | Graue Panther | Die Grauen – Graue Panther |
+| L.F.M. | Gruppe Löhmann, Felgenträger, Magnitz |
+| LKR | Liberal-Konservative Reformer |
+| M.R.F. | Gruppe Magnitz, Runge, Felgenträger |
+| non-party | Speaker without party affiliation |
 | NPD | Nationaldemokratische Partei Deutschlands |
 | ÖDP | Ökologisch-Demokratische Partei |
+| PDS | Partei des Demokratischen Sozialismus |
 | Piraten | Piratenpartei Deutschland |
-| REP | Die Republikaner |
 | Regenbogen | Regenbogen – Für eine neue Linke |
+| REP | Die Republikaner |
+| Schill-Partei | Partei Rechtsstaatlicher Offensive |
+| SPD | Sozialdemokratische Partei Deutschlands |
 | SSW | Südschleswigscher Wählerverband |
-| M.R.F. | Gruppe Magnitz, Runge, Felgenträger |
-| L.F.M. | Gruppe Löhmann, Felgenträger, Magnitz |
-
 
 ### Role
 
@@ -145,10 +148,10 @@ Selected datasets can be downloaded freely in **JSON** format.
 - legislativeperiod 
 - sessionno 
 - date 
-- source_file 
+- source_file
+- speechno
 - name 
 - role 
-- position
 - party 
 - topic
 - state 
@@ -167,6 +170,9 @@ Each speech contribution is divided into individual sentences. Each sentence is 
 | type | See Section 2.1 |
 | ner | Output of German NER in Flair + additional label **Party** (nested structure) |
 | legal_ner | Output of NER for German legal text in Flair + additional label **Party** (nested structure) |
+|page|	Page number in the original parliamentary transcript|
+|protocol_position|Position of the sentence within the parliamentary transcript|
+|seq_no|	Sequential number indicating the order of the sentence|
 
 ### `ner` and `legal_ner` Fields
 
