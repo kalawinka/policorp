@@ -1,18 +1,21 @@
 # 1. Description of the Available Metadata
 
+Selected datasets can be downloaded freely in **JSON** format.
+
 |  **Field name**                    | **Description**  |
 |------|-------------|
 | agenda_id | Internal unique ID for each agenda within the session |
 | speech_id | Internal unique ID for each speech contribution within the agenda |
 | speaker_id | Unique speaker ID. Corresponds with the speaker ID from the database of German Parliament Members |
 | party_id | Internal unique ID for each party |
-| legislativeperiod | The legislative period |
+| legislativeperiod | The legislative period (LP) |
 | sessionno | The session number |
+|agendano|	Sequential number of the agenda item |
 | date | The date of the session |
 | source_file | Link to the source file on the website of the German Parliament |
 | description | Description of the agenda |
 | agenda_type | Type of the agenda |
-| agenda_nr | Number of the agenda in the session |
+| agenda_nr | Number of the agenda. From September 8, 2021, identical to agendano, for earlier LPs taken directly from the GermaParl corpus  |
 | name | Full name of the speaker |
 | role | Role of the speaker (e.g., presidency, government, member of parliament) |
 | position | Position of the speaker |
@@ -162,34 +165,7 @@ This section explains the functionality of the advanced search feature.
 
 ---
 
-# 3. Fields Available in the Downloaded Data
-
-Selected datasets can be downloaded freely in **JSON** format.
-
-- **Subsection 3.1** provides a list of the available metadata fields.
-- **Subsection 3.2** provides a description of the nested field `text_raw` 
-
-## 3.1	List of the available metadata fields
-
-- agenda_id 
-- speech_id 
-- speaker_id 
-- party_id 
-- legislativeperiod 
-- sessionno 
-- date 
-- source_file 
-- description 
-- agenda_type 
-- agenda_nr 
-- name 
-- role 
-- position
-- party 
-- topic 
-- text_raw 
-
-## 3.2 `text_raw` Field Description
+# 3. `text_raw` Field Description
 
 The `text_raw` field contains the transcript of a single speaker’s speech contribution and has a nested structure.  
 Each speech contribution is divided into individual sentences. Each sentence is represented as a single element along with its type and any available annotations.
@@ -199,6 +175,7 @@ Each speech contribution is divided into individual sentences. Each sentence is 
 |  **Field name**                    | **Description** |
 |------|-------------|
 | text | Sentence of a speech contribution |
+|seq_no|	Sequential number indicating the order of the sentence|
 | type | See Section 2.1 |
 | ner | Output of German NER in Flair + additional label **Party** (nested structure) |
 | legal_ner | Output of NER for German legal text in Flair + additional label **Party** (nested structure) |
