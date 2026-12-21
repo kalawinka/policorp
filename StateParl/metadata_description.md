@@ -1,4 +1,5 @@
 # 1. Description of the Available Metadata
+Selected datasets can be downloaded freely in **JSON** format.
 
 |  **Field name**                    | **Description**  |
 |------|-------------|
@@ -132,16 +133,10 @@ This section explains the functionality of the advanced search feature.
 
 ---
 
-# 3. Fields Available in the Downloaded Data
-
-Selected datasets can be downloaded freely in **JSON** format.
-
-- **Subsection 3.1** provides a description of the nested field `text_raw` 
-
-## 3.1 `text_raw` Field Description
+# 3. `text_raw` Field Description
 
 The `text_raw` field contains the transcript of a single speaker’s speech contribution and has a nested structure.  
-Each speech contribution is divided into individual sentences. Each sentence is represented as a single element along with its type and any available annotations.
+Each speech contribution is divided into phrases containing one or multiple sentences. Each phrase is represented as a single element along with its type and any available annotations.
 
 ### `text_raw` Fields
 
