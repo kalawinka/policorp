@@ -8,7 +8,7 @@
 | party_id | Internal unique ID for each party |
 | legislativeperiod | The legislative period |
 | sessionno | The session number |
-|speechno|Sequential number indicating the order of the speech contribution within the session |
+|speechno| Sequential number indicating the order of the speech contribution within the session |
 | date | The date of the session |
 | source_file | Link to the source file |
 | name | Full name of the speaker |
@@ -136,28 +136,9 @@ This section explains the functionality of the advanced search feature.
 
 Selected datasets can be downloaded freely in **JSON** format.
 
-- **Subsection 3.1** provides a list of the available metadata fields.
-- **Subsection 3.2** provides a description of the nested field `text_raw` 
+- **Subsection 3.1** provides a description of the nested field `text_raw` 
 
-## 3.1	List of the available metadata fields
-
-- session_id 
-- speech_id 
-- speaker_id 
-- party_id 
-- legislativeperiod 
-- sessionno 
-- date 
-- source_file
-- speechno
-- name 
-- role 
-- party 
-- topic
-- state 
-- text_raw 
-
-## 3.2 `text_raw` Field Description
+## 3.1 `text_raw` Field Description
 
 The `text_raw` field contains the transcript of a single speaker’s speech contribution and has a nested structure.  
 Each speech contribution is divided into individual sentences. Each sentence is represented as a single element along with its type and any available annotations.
